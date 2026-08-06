@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Awareness Lesson</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="course-player">
+      <div class="top-bar">
+        <button id="homeBtn" class="top-bar-nav-btn" type="button" aria-label="Return to home screen">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9.5a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V10"/><path d="M10 20.5V14.5h4v6"/></svg>
+          <span>Home</span>
+        </button>
+
+        <div class="progress">
+          <div class="progress-fill"></div>
+        </div>
+
+        <div id="slideCounter"></div>
+
+        <button id="exitBtn" class="top-bar-nav-btn top-bar-nav-btn-exit" type="button" aria-label="Exit this lesson">
+          <span>Exit</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="module-brand-bar">
+        <a class="module-brand" href="index.html">
+          <img src="images/datascience.jpg" alt="DataScience" />
+        </a>
+      </div>
+
+      <div class="slide">
+        <div class="content-area">
+          <span class="tag"> Awareness Learning </span>
+
+          <h1 id="title"></h1>
+
+          <h2 id="subtitle"></h2>
+
+          <div id="description"></div>
+        </div>
+
+        <div class="image-area">
+          <div id="slideGraphic"></div>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button id="prevBtn">← Previous</button>
+
+        <button id="nextBtn">Next →</button>
+      </div>
+
+      <div id="completionScreen" class="completion-screen">
+        <span class="completion-icon">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4.5h8v5a4 4 0 0 1-8 0v-5Z"/><path d="M8 5.5H5.5A2.5 2.5 0 0 0 5 10.4l2 .9M16 5.5h2.5A2.5 2.5 0 0 1 19 10.4l-2 .9"/><path d="M12 13.5V17M9 20h6M9.5 20v-1.6c0-.7.4-1.2 1-1.4h3c.6.2 1 .7 1 1.4V20"/></svg>
+        </span>
+        <h1>Congratulations!</h1>
+
+        <h2>Lesson Completed</h2>
+
+        <p>You have successfully completed this Awareness module.</p>
+
+        <button onclick="goHome()">Return To Lessons</button>
+      </div>
+
+      <div class="exit-confirm-overlay" id="exitConfirm">
+        <div class="exit-confirm-box">
+          <h3>Exit this lesson?</h3>
+          <p>Your progress on this lesson won't be saved and you'll be taken back to the lesson library.</p>
+          <div class="exit-confirm-actions">
+            <button id="exitCancelBtn" class="btn-ghost" type="button">Keep Learning</button>
+            <button id="exitConfirmBtn" class="btn-danger" type="button">Exit Lesson</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/icons.js"></script>
+    <script src="modules/module1.js"></script>
+    <script src="modules/module2.js"></script>
+    <script src="modules/module3.js"></script>
+    <script src="modules/module4.js"></script>
+    <script src="modules/module5.js"></script>
+    <script src="modules/module6.js"></script>
+    <script src="modules/module7.js"></script>
+    <script src="modules/module8.js"></script>
+    <script src="modules/module9.js"></script>
+    <script src="modules/module10.js"></script>
+    <script src="modules/module11.js"></script>
+    <script src="modules/module12.js"></script>
+    <script src="modules/module13.js"></script>
+    <script src="modules/module14.js"></script>
+    <script src="modules/module15.js"></script>
+    <script src="modules/module16.js"></script>
+
+    <script src="js/player.js"></script>
+  </body>
+</html>
